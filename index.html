@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planeta Digital</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #1e1e2f;
+    color: #fff;
+    text-align: center;
+  }
+
+  header {
+    padding: 20px;
+    background: rgba(0,0,0,0.4);
+  }
+
+  h1 {
+    margin: 10px 0 0;
+    font-size: 2em;
+    background: linear-gradient(to right, #4facfe, #9b59b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  nav {
+    margin: 20px 0;
+  }
+
+  nav button {
+    background: #4facfe;
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 25px;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  nav button.active {
+    background: #9b59b6;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  }
+
+  nav button:hover {
+    transform: scale(1.05);
+  }
+
+  section {
+    display: none;
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: left;
+  }
+
+  section.active {
+    display: block;
+  }
+
+  h2 {
+    color: #4facfe;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  h3 {
+    color: #9b59b6;
+    margin-top: 20px;
+  }
+
+  .card {
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1em;
+    color: #fff;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .card i {
+    font-size: 1.5em;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+
+  /* Gradientes suaves por categoria */
+  .cronograma { background: linear-gradient(90deg, rgba(79,172,254,0.2), rgba(79,172,254,0.4)); border-left: 5px solid #4facfe; }
+  .digitais { background: linear-gradient(90deg, rgba(67,233,123,0.2), rgba(67,233,123,0.4)); border-left: 5px solid #43e97b; }
+  .educativos { background: linear-gradient(90deg, rgba(155,89,182,0.2), rgba(155,89,182,0.4)); border-left: 5px solid #9b59b6; }
+  .presenciais { background: linear-gradient(90deg, rgba(240,147,79,0.2), rgba(240,147,79,0.4)); border-left: 5px solid #f0934f; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 1.5em; }
+    .card { font-size: 0.95em; }
+  }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h1>Planeta Digital</h1>
+</header>
+
+<nav>
+  <button class="tab-btn active" data-tab="cronograma">🗓️ Cronograma</button>
+  <button class="tab-btn" data-tab="servicos">💻 Serviços</button>
+</nav>
+
+<section id="cronograma" class="active">
+  <h2>🗓️ Cronograma</h2>
+  <div class="card cronograma"><i class="fas fa-users"></i><b>Semana 1:</b> Escolha da equipe, definição de papéis e brainstorming inicial.</div>
+  <div class="card cronograma"><i class="fas fa-search"></i><b>Semana 2:</b> Pesquisa de mercado na cidade, lista de possíveis serviços.</div>
+  <div class="card cronograma"><i class="fas fa-paint-brush"></i><b>Semana 3:</b> Criação de identidade visual, nome e logotipo.</div>
+  <div class="card cronograma"><i class="fas fa-bullhorn"></i><b>Semana 4:</b> Divulgação inicial e primeiro atendimento/piloto.</div>
+  <div class="card cronograma"><i class="fas fa-sync-alt"></i><b>Semana 5 em diante:</b> Acompanhamento, ajustes e novos serviços.</div>
+</section>
+
+<section id="servicos">
+  <h2>💻 Serviços</h2>
+
+  <h3>🔹 Serviços Digitais</h3>
+  <div class="card digitais"><i class="fas fa-share-alt"></i> Criação e gerenciamento de redes sociais para pequenos negócios.</div>
+  <div class="card digitais"><i class="fas fa-image"></i> Produção de artes digitais (posts, flyers, banners) no Canva.</div>
+  <div class="card digitais"><i class="fas fa-globe"></i> Criação de sites institucionais simples (Google Sites, WordPress ou Wix).</div>
+  <div class="card digitais"><i class="fas fa-tools"></i> Suporte em tecnologia básica (instalação de aplicativos, configuração de e-mails).</div>
+  <div class="card digitais"><i class="fas fa-location-dot"></i> Auxílio em cadastro de empresas no Google Meu Negócio.</div>
+
+  <h3>🔹 Serviços Educativos</h3>
+  <div class="card educativos"><i class="fas fa-chalkboard-teacher"></i> Oficinas rápidas de informática básica para a comunidade.</div>
+  <div class="card educativos"><i class="fas fa-shield-alt"></i> Minicursos de segurança digital (uso seguro de Pix, prevenção de golpes).</div>
+  <div class="card educativos"><i class="fas fa-laptop-code"></i> Aulas de informática para crianças, adultos e idosos.</div>
+  <div class="card educativos"><i class="fas fa-folder-open"></i> Orientações sobre ferramentas gratuitas (Google Drive, Docs, Planilhas).</div>
+
+  <h3>🔹 Serviços Presenciais/Locais</h3>
+  <div class="card presenciais"><i class="fas fa-print"></i> Impressão e digitalização de documentos.</div>
+  <div class="card presenciais"><i class="fas fa-file-alt"></i> Auxílio em preenchimento de formulários online.</div>
+  <div class="card presenciais"><i class="fas fa-handshake"></i> Consultoria básica para negócios locais (divulgação no WhatsApp/Instagram).</div>
+  <div class="card presenciais"><i class="fas fa-bullhorn"></i> Produção de materiais de divulgação (cartazes, panfletos, cartões digitais).</div>
+</section>
+
+<script>
+  const tabs = document.querySelectorAll('.tab-btn');
+  const sections = document.querySelectorAll('section');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(btn => btn.classList.remove('active'));
+      tab.classList.add('active');
+      sections.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(tab.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
